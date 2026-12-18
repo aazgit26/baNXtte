@@ -1,0 +1,36 @@
+baNXtte is a modified version of FullDex, changed in December 2026: only the Nintendo Switch program is
+kept, with a plain ROM list, a small pause menu and a new GBA player; the other features and platforms are
+removed. The changes are recorded in the Git history. It identifies itself to RetroAchievements as baNXtte.
+
+baNXtte is not affiliated with or endorsed by Nintendo, Game Freak, The Pokemon Company, RetroAchievements
+or the FullDex project. It includes no games or Nintendo BIOS; bring your own legally obtained ROMs.
+
+FullDex's own notice follows.
+
+FullDex — Project and Third-Party Attribution
+
+Project maintained by:
+https://github.com/mamesj
+
+Official project:
+https://github.com/mamesj/fulldex
+
+FullDex-specific modifications and integration work have been developed since 2026. Authorship of individual contributions is recorded in the Git history.
+
+ORIGINAL UPSTREAM PROJECT
+
+FullDex is derived from ClickingMaster/ssrecomp:
+https://github.com/ClickingMaster/ssrecomp
+
+Original copyright and licence notices must be preserved.
+
+OTHER THIRD-PARTY COMPONENTS
+
+FullDex incorporates or builds on other open-source components, including melonDS (GPL-3.0), mGBA (MPL 2.0; its licence is in gba/LICENSE-mgba.txt), rcheevos (MIT), stb_image (MIT or public domain) and the Spleen font (BSD 2-Clause;
+its licence is in frontend/font_spleen.h).
+
+See the README, LICENSE and applicable third-party licence notices for additional attribution and licensing information.
+
+Copyright in third-party code remains with its respective holders.
+
+This notice does not restrict rights granted by the applicable open-source licences.

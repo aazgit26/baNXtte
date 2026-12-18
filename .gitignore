@@ -1,0 +1,10 @@
+/build*/
+/out/
+/gen/
+!/build.sh
+*.nds
+*.sav
+*.gba
+*.nro
+*.zip
+__pycache__/

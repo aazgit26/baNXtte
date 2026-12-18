@@ -1,0 +1,16 @@
+# Builds baNXtte-switch.zip without a ROM (no HeartGold or SoulSilver: see README). It is under the
+# run's artifacts.
+name: Build
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: ./build.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: baNXtte-switch
+          path: out/baNXtte-switch.zip
