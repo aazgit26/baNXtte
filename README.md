@@ -58,6 +58,10 @@ RetroAchievements turns wide map loading off (it needs the game's memory laid ou
 
 `build/banxtte game.gba` (or `.nds`, with `--interp`) plays one in a window.
 
+## Credits
+
+Based on [FullDex](https://github.com/mamesj/fulldex), with melonDS and mGBA. Made with help from Claude (Anthropic).
+
 ## Licence
 
 GPL-3.0, as FullDex and melonDS; mGBA is under the MPL 2.0. See LICENSE and NOTICE. No ROMs, BIOS or saves
